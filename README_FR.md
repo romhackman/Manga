@@ -77,6 +77,60 @@ Ce projet est sous **[Licence MIT](LICENSE)**.
 
 ---
 
+## 🚀 Mise à jour importante : découvrez MangaCV2 !
+
+[**➡️ TÉLÉCHARGER MANGACV2 – Dépôt GitHub**](https://github.com/romhackman/MangaCV2)
+
+<a href="https://github.com/romhackman/MangaCV2">
+  <img src="https://raw.githubusercontent.com/romhackman/Manga_Downloader_installer/main/Bank_Image/update/banner.svg" alt="MangaCV2 – Le successeur de Manga Downloader" width="100%">
+</a>
+
+### 📢 Qu'est-ce qui change ?
+
+Le projet original Manga Downloader nécessite désormais très peu de maintenance grâce à son nouveau successeur, **MangaCV2**.
+
+MangaCV2 est un projet successeur développé en C++, conçu pour continuer à proposer le téléchargement de scans de mangas avec une base de code plus moderne et plus facile à maintenir.
+
+Le projet original passe désormais en mode maintenance minimale. Cela signifie que les principaux développements et améliorations seront désormais principalement consacrés à MangaCV2.
+
+### ✨ Pourquoi passer à MangaCV2 ?
+
+- 🚀 **Des performances accrues** – Profitez de téléchargements plus rapides et d'une expérience plus réactive.
+- 📦 **Une application plus légère** – Une taille d'application considérablement réduite.
+- 🎨 **Un design moderne** – Une interface plus épurée, soignée et agréable à utiliser.
+- 🧩 **Une utilisation simplifiée** – Une expérience utilisateur plus intuitive et accessible.
+- 💾 **Une consommation de RAM réduite** – Une utilisation de la mémoire optimisée.
+- 🔧 **Une installation simplifiée** – Une installation moins complexe pour une prise en main plus rapide.
+- 📈 **De futures améliorations** – Un développement actif, de nouvelles fonctionnalités et des améliorations continues.
+- ⚡ **Une implémentation moderne en C++** – Une nouvelle génération du projet, pensée pour offrir de meilleures performances et une maintenance simplifiée.
+
+### ❤️ Un immense merci
+
+Je tiens à remercier sincèrement toutes les personnes qui ont soutenu le projet original Manga Downloader, ainsi que celles qui continueront à me soutenir, moi et MangaCV2.
+
+Ce projet représente bien plus pour moi qu'une simple application de téléchargement de mangas.
+
+C'est en réalité le projet qui m'a fait découvrir la programmation et qui m'a donné envie de m'y consacrer pleinement. C'est grâce à Manga Downloader que j'ai fait mes premiers véritables pas dans cet univers, que j'ai commencé à apprendre, à expérimenter, à faire des erreurs, à m'améliorer et finalement à découvrir une passion qui m'accompagne encore aujourd'hui.
+
+Avec du recul, je réalise à quel point ce projet m'a permis de grandir, non seulement en tant que développeur, mais aussi en tant que personne.
+
+Sans ce projet, je n'aurais peut-être jamais commencé cette aventure ni découvert à quel point j'aime créer des choses grâce au code.
+
+MangaCV2 n'est pas simplement un successeur. C'est également un nouveau chapitre dans une aventure qui a commencé avec un simple projet et qui s'est transformée en une véritable passion.
+
+**Merci à toutes les personnes qui ont utilisé Manga Downloader, signalé des bugs, partagé leurs retours, encouragé et soutenu le projet tout au long de cette aventure.**
+
+Et merci également à toutes celles et ceux qui continueront à suivre et à soutenir ce nouveau projet.
+
+Votre soutien représente bien plus que vous ne pouvez l'imaginer. ❤️
+
+**Ce n'est pas la fin de l'histoire de Manga Downloader. C'est le début de quelque chose de nouveau.**
+
+Merci à toutes et à tous ! ❤️
+
+---
+
+
 ## Launcher
 
 ![Launcher](https://github.com/romhackman/Manga_Downloader_installer/blob/main/Bank_Image/home/logo.png?raw=true)
